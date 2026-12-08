@@ -2,13 +2,13 @@ pipeline {
     agent any
     
     tools {
-      nodejs 'frontend'
+      nodejs 'assesment-frontend'
     }
     
      environment {
         AWS_DEFAULT_REGION = 'ap-northeast-2'
         S3_BUCKET = 'asrari-front-buck'
-        CLOUDFRONT_DIST_ID= 'assesment-frontend'
+        CLOUDFRONT_DIST_ID= 'E1JJEEQ7FY2LA9'
         AWS_CREDENTIALS= credentials('aws-id')
         }
     
