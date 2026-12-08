@@ -2,7 +2,7 @@ pipeline {
     agent any
     
     tools {
-      nodejs 'assesment-frontend'
+      nodejs 'Nodejs'
     }
     
      environment {
